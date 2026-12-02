@@ -1859,3 +1859,12 @@ button.x-pal-dot { cursor: pointer; }
 @media (max-width: 560px) {
   .edu-bank-grid { grid-template-columns: 1fr; }
 }
+
+/* Cookie consent banner */
+.cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 20px; background: #0F2A2E; color: #FFFFFF; box-shadow: 0 -2px 12px rgba(0,0,0,0.25); }
+.cookie-banner p { flex: 1 1 260px; margin: 0; font-size: 14px; line-height: 1.5; }
+.cookie-banner a { color: #FDBA3C; font-weight: 700; }
+.cookie-btn { border: none; border-radius: 8px; padding: 9px 18px; font-weight: 700; font-size: 14px; cursor: pointer; }
+.cookie-accept { background: #F97316; color: #FFFFFF; }
+.cookie-decline { background: transparent; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.6); }
+@media (max-width: 560px) { .cookie-banner { padding: 12px 14px; } }

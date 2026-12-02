@@ -148,3 +148,48 @@
     } catch (e) { /* non-critical */ }
   });
 })();
+
+/* Cookie consent banner: shows once until the visitor chooses. The choice is
+   stored in localStorage only — the site itself sets no cookies. */
+(function () {
+  "use strict";
+  function showBanner() {
+    try {
+      if (window.localStorage.getItem("bt-cookie-consent")) return;
+    } catch (e) { /* storage unavailable: show the banner on every visit */ }
+    var bar = document.createElement("div");
+    bar.className = "cookie-banner";
+    bar.setAttribute("role", "dialog");
+    bar.setAttribute("aria-label", "Cookie consent");
+    var text = document.createElement("p");
+    text.textContent = "We use cookies from Google Analytics and Google AdSense to understand visits and show ads. See our ";
+    var link = document.createElement("a");
+    link.href = "cookie-policy.html";
+    link.textContent = "Cookie Policy";
+    text.appendChild(link);
+    text.appendChild(document.createTextNode("."));
+    var accept = document.createElement("button");
+    accept.type = "button";
+    accept.className = "cookie-btn cookie-accept";
+    accept.textContent = "Accept";
+    var decline = document.createElement("button");
+    decline.type = "button";
+    decline.className = "cookie-btn cookie-decline";
+    decline.textContent = "Decline";
+    function choose(value) {
+      try { window.localStorage.setItem("bt-cookie-consent", value); } catch (e) {}
+      if (bar.parentNode) bar.parentNode.removeChild(bar);
+    }
+    accept.addEventListener("click", function () { choose("accepted"); });
+    decline.addEventListener("click", function () { choose("declined"); });
+    bar.appendChild(text);
+    bar.appendChild(accept);
+    bar.appendChild(decline);
+    document.body.appendChild(bar);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", showBanner);
+  } else {
+    showBanner();
+  }
+})();

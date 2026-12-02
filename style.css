@@ -18,12 +18,12 @@
   --teal-light: #14B8A6;
   --teal-tint: #E6F4F1;
   --teal-pale: #F2F8F7;
-  --coral: #F97316;
-  --coral-dark: #EA580C;
+  --coral: #C2410C;
+  --coral-dark: #9A3412;
   --coral-tint: #FFF1E6;
-  --gold: #F97316;
-  --gold-dark: #EA580C;
-  --gold-light: #EA580C;
+  --gold: #C2410C;
+  --gold-dark: #9A3412;
+  --gold-light: #9A3412;
   --gold-tint: #FFF1E6;
   --bg: #FFFFFF;
   --bg-soft: #F2F8F7;
@@ -216,11 +216,11 @@ li { margin-bottom: 0.35em; }
 }
 .btn:hover { text-decoration: none; transform: translateY(-1px); }
 .btn-primary {
-  background: #F97316;
+  background: #C2410C;
   color: #FFFFFF;
   box-shadow: 0 8px 20px rgba(249, 115, 22, 0.35);
 }
-.btn-primary:hover { background: #EA580C; }
+.btn-primary:hover { background: #9A3412; }
 .btn-secondary {
   background: #FFFFFF;
   color: var(--teal);
@@ -228,11 +228,11 @@ li { margin-bottom: 0.35em; }
 }
 .btn-secondary:hover { background: #E6F4F1; }
 .btn-green {
-  background: #F97316;
+  background: #C2410C;
   color: #FFFFFF;
   box-shadow: 0 8px 20px rgba(249, 115, 22, 0.25);
 }
-.btn-green:hover { background: #EA580C; }
+.btn-green:hover { background: #9A3412; }
 .btn-outline {
   border-color: var(--teal);
   color: var(--teal);
@@ -242,7 +242,7 @@ li { margin-bottom: 0.35em; }
 .btn-block { display: block; width: 100%; }
 .btn-book {
   display: inline-block;
-  background: #F97316;
+  background: #C2410C;
   color: #FFFFFF;
   font-weight: 800;
   padding: 15px 28px;
@@ -250,7 +250,7 @@ li { margin-bottom: 0.35em; }
   font-size: 1.05rem;
   box-shadow: 0 8px 20px rgba(249, 115, 22, 0.35);
 }
-.btn-book:hover { text-decoration: none; background: #EA580C; }
+.btn-book:hover { text-decoration: none; background: #9A3412; }
 .link-btn {
   background: none;
   border: none;
@@ -1632,7 +1632,7 @@ button.x-pal-dot { cursor: pointer; }
 .edu-doodle {
   position: absolute;
   font-size: 28px;
-  color: #F97316;
+  color: #C2410C;
   line-height: 1;
   pointer-events: none;
   z-index: 2;
@@ -1694,7 +1694,7 @@ button.x-pal-dot { cursor: pointer; }
   box-shadow: 0 10px 30px rgba(15, 118, 110, 0.08);
 }
 .edu-tile.teal { background: #0F766E; }
-.edu-tile.orange { background: #F97316; }
+.edu-tile.orange { background: #C2410C; }
 .edu-tile strong {
   display: block;
   font-family: var(--font-display);
@@ -1724,7 +1724,7 @@ button.x-pal-dot { cursor: pointer; }
   font-size: 1.05rem;
   flex-shrink: 0;
 }
-.edu-testimonial .edu-avatar.orange { background: #F97316; }
+.edu-testimonial .edu-avatar.orange { background: #C2410C; }
 .edu-testimonial .edu-name { font-weight: 800; color: #111827; }
 .edu-testimonial .edu-role { color: #5B6472; font-size: 0.9rem; }
 .edu-cta {
@@ -1737,8 +1737,8 @@ button.x-pal-dot { cursor: pointer; }
 }
 .edu-cta h2 { color: #FFFFFF; }
 .edu-cta p { color: rgba(255, 255, 255, 0.85); }
-.edu-cta .btn-orange, .edu-cta .btn-primary { background: #F97316; color: #FFFFFF; }
-.edu-cta .btn-orange:hover, .edu-cta .btn-primary:hover { background: #EA580C; }
+.edu-cta .btn-orange, .edu-cta .btn-primary { background: #C2410C; color: #FFFFFF; }
+.edu-cta .btn-orange:hover, .edu-cta .btn-primary:hover { background: #9A3412; }
 .edu-bank-card {
   background: #FFFFFF;
   border: 1px solid #E5E7EB;
@@ -1756,7 +1756,7 @@ button.x-pal-dot { cursor: pointer; }
   display: inline-flex;
   align-items: center;
   background: #FFF1E6;
-  color: #EA580C;
+  color: #9A3412;
   font-weight: 800;
   font-size: 0.8rem;
   padding: 5px 12px;
@@ -1775,12 +1775,12 @@ button.x-pal-dot { cursor: pointer; }
   font-size: 1rem;
   font-family: var(--font);
   text-align: center;
-  background: #F97316;
+  background: #C2410C;
   color: #FFFFFF;
   box-shadow: 0 8px 20px rgba(249, 115, 22, 0.35);
   transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
 }
-.btn-orange:hover { background: #EA580C; text-decoration: none; transform: translateY(-1px); }
+.btn-orange:hover { background: #9A3412; text-decoration: none; transform: translateY(-1px); }
 .btn-outline-teal {
   display: inline-block;
   padding: 14px 28px;
@@ -1812,7 +1812,7 @@ button.x-pal-dot { cursor: pointer; }
 .edu-hero-tagline { font-size: 1.1rem; line-height: 1.65; color: #5B6472; margin: 16px 0 24px; }
 .edu-hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
 .edu-hero-trust { font-size: 0.95rem; font-weight: 700; color: #111827; }
-.edu-doodle-orange { color: #F97316; }
+.edu-doodle-orange { color: #C2410C; }
 .edu-doodle-teal { color: #0F766E; }
 .edu-flow { background: #F2F8F7; padding: 48px 0; }
 .edu-flow-card { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 24px; box-shadow: 0 10px 30px rgba(15, 118, 110, 0.08); padding: 32px; }
@@ -1843,7 +1843,7 @@ button.x-pal-dot { cursor: pointer; }
 .edu-num { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #E6F4F1; color: #0B5E57; font-weight: 800; font-size: 1.05rem; }
 .edu-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .edu-step { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 20px; padding: 24px; }
-.edu-step-num { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #F97316; color: #FFFFFF; font-weight: 800; font-size: 1.2rem; margin-bottom: 14px; }
+.edu-step-num { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #C2410C; color: #FFFFFF; font-weight: 800; font-size: 1.2rem; margin-bottom: 14px; }
 .edu-step h3 { margin-bottom: 6px; }
 .edu-step p { color: #5B6472; }
 .edu-feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -1865,6 +1865,6 @@ button.x-pal-dot { cursor: pointer; }
 .cookie-banner p { flex: 1 1 260px; margin: 0; font-size: 14px; line-height: 1.5; }
 .cookie-banner a { color: #FDBA3C; font-weight: 700; }
 .cookie-btn { border: none; border-radius: 8px; padding: 9px 18px; font-weight: 700; font-size: 14px; cursor: pointer; }
-.cookie-accept { background: #F97316; color: #FFFFFF; }
+.cookie-accept { background: #C2410C; color: #FFFFFF; }
 .cookie-decline { background: transparent; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.6); }
 @media (max-width: 560px) { .cookie-banner { padding: 12px 14px; } }

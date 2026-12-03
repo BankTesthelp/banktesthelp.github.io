@@ -660,6 +660,138 @@
    ],
    "answer": 1,
    "explanation": "Good service means prompt, polite and accurate assistance."
+  },
+  {
+   "q": "Choose the word closest in meaning to FRUGAL.",
+   "options": [
+    "Wasteful",
+    "Thrifty",
+    "Generous",
+    "Careless"
+   ],
+   "answer": 1,
+   "explanation": "Frugal means careful with money, so thrifty is its closest synonym."
+  },
+  {
+   "q": "Fill in the blank: The customer ___ his cheque book yesterday.",
+   "options": [
+    "collect",
+    "collected",
+    "collects",
+    "collecting"
+   ],
+   "answer": 1,
+   "explanation": "'Yesterday' shows past time, so the verb must be in the past tense."
+  },
+  {
+   "q": "A bank charges 12% profit per year on a loan of Rs. 50,000. How much profit is charged in one year?",
+   "options": [
+    "Rs. 5,000",
+    "Rs. 6,000",
+    "Rs. 6,500",
+    "Rs. 7,000"
+   ],
+   "answer": 1,
+   "explanation": "12% of Rs. 50,000 is Rs. 6,000."
+  },
+  {
+   "q": "The average of 8 numbers is 25. What is their total?",
+   "options": [
+    "150",
+    "175",
+    "200",
+    "225"
+   ],
+   "answer": 2,
+   "explanation": "Total = average x count = 25 x 8 = 200."
+  },
+  {
+   "q": "Find the next number in the series: 5, 10, 19, 32, 49, ?",
+   "options": [
+    "66",
+    "68",
+    "70",
+    "72"
+   ],
+   "answer": 2,
+   "explanation": "The differences increase by 4 (5, 9, 13, 17), so the next difference is 21 and 49 + 21 = 70."
+  },
+  {
+   "q": "Find the odd one out: 121, 144, 169, 190",
+   "options": [
+    "121",
+    "144",
+    "169",
+    "190"
+   ],
+   "answer": 3,
+   "explanation": "121, 144 and 169 are perfect squares (11, 12 and 13 squared), but 190 is not."
+  },
+  {
+   "q": "In a Murabaha transaction, the bank must disclose to the customer:",
+   "options": [
+    "Only the selling price",
+    "The cost price and the profit margin",
+    "The bank's total deposits",
+    "The customer's credit score"
+   ],
+   "answer": 1,
+   "explanation": "In Murabaha the bank must disclose its cost and the profit it adds."
+  },
+  {
+   "q": "Zakat on cash savings is charged at the rate of:",
+   "options": [
+    "2.5%",
+    "5%",
+    "7.5%",
+    "10%"
+   ],
+   "answer": 0,
+   "explanation": "Zakat on cash and savings is 2.5% of the amount held for one lunar year."
+  },
+  {
+   "q": "In Takaful, the contributions of participants are treated as:",
+   "options": [
+    "Interest-bearing deposits",
+    "Donations (Tabarru) to a common pool",
+    "Loans to the operator",
+    "Shares in the company"
+   ],
+   "answer": 1,
+   "explanation": "Takaful works on mutual help, so contributions are donations to a shared pool."
+  },
+  {
+   "q": "KIBOR is used by banks in Pakistan mainly to:",
+   "options": [
+    "Print currency notes",
+    "Set the benchmark rate for lending",
+    "Issue debit cards",
+    "Clear foreign cheques"
+   ],
+   "answer": 1,
+   "explanation": "KIBOR is the benchmark rate banks use for lending."
+  },
+  {
+   "q": "Through RAAST, a customer can send money using:",
+   "options": [
+    "Only a cheque book",
+    "The receiver's mobile number or IBAN",
+    "Only a credit card",
+    "A demand draft"
+   ],
+   "answer": 1,
+   "explanation": "RAAST allows instant transfers using a mobile number or IBAN."
+  },
+  {
+   "q": "Which account is best suited for a customer who wants to earn profit on savings and withdraws money only occasionally?",
+   "options": [
+    "Current account",
+    "PLS savings account",
+    "Foreign currency account",
+    "Joint account"
+   ],
+   "answer": 1,
+   "explanation": "A PLS savings account earns profit and suits occasional withdrawals."
   }
  ]
 }

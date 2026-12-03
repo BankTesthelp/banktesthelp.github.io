@@ -23,8 +23,8 @@
   // Dedicated "recent" tests built from the user's own sent questions.
   // Loaded whole-file, in file order, via mock.html?bank=X&test=Y.
   var RECENT_TESTS = {
-    "recent": { bank: "ubl", file: "ubl-recent-pattern-2026.json", minutes: 20, count: 15, title: "UBL \u2014 Recent Test 2026", label: "Recent Test 2026" },
-    "pbo-recent": { bank: "meezan", file: "meezan-pbo-recent-2026.json", minutes: 75, count: 60, title: "Meezan PBO \u2014 Recent Test 2026", label: "Recent Test 2026" },
+    "recent": { bank: "ubl", file: "ubl-recent-pattern-2026.json", minutes: 20, count: 18, title: "UBL \u2014 Recent Test 2026", label: "Recent Test 2026" },
+    "pbo-recent": { bank: "meezan", file: "meezan-pbo-recent-2026.json", minutes: 75, count: 72, title: "Meezan PBO \u2014 Recent Test 2026", label: "Recent Test 2026" },
     "sbots-2026": { bank: "sbp", file: "sbp-sbots-2026.json", minutes: 75, count: 60, title: "SBP SBOTS \u2014 Test 2026", label: "SBOTS 2026" }
   };
   function recentKeyForBank(bank) {

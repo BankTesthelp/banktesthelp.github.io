@@ -18,13 +18,13 @@
 ## Preparation guides
 
 - [SBOTS Preparation Guide](https://banktestprep.banktesthelp.github.io/sbots-guide.html)
-- [SBOTS Test Pattern and Syllabus](https://banktestprep.banktesthelp.github.io/sbots-test-pattern-syllabus.html)
+- [SBOTS Test Pattern and Syllabus](https://banktestprep.banktesthelp.github.io/sbots-test-pattern.html)
 - [Meezan PBO Guide](https://banktestprep.banktesthelp.github.io/meezan-pbo-guide.html)
 - [Meezan PBO Test Pattern](https://banktestprep.banktesthelp.github.io/meezan-pbo-test-pattern.html)
 - [UBL Test Pattern](https://banktestprep.banktesthelp.github.io/ubl-test-pattern.html)
 - [NBP MTO Test Pattern](https://banktestprep.banktesthelp.github.io/nbp-mto-test-pattern.html)
 - [HBL Test Pattern](https://banktestprep.banktesthelp.github.io/hbl-test-pattern.html)
-- [Bank Jobs in Pakistan](https://banktestprep.banktesthelp.github.io/bank-jobs-in-pakistan.html)
+- [Bank Jobs in Pakistan](https://banktestprep.banktesthelp.github.io/bank-jobs.html)
 - [Bank Test Preparation for Beginners](https://banktestprep.banktesthelp.github.io/bank-test-preparation-beginners.html)
 - [English Preparation Guide](https://banktestprep.banktesthelp.github.io/english-preparation-guide.html)
 - [Math Preparation Guide](https://banktestprep.banktesthelp.github.io/math-preparation-guide.html)

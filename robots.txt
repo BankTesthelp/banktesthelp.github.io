@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 
-
 # AI search bots explicitly allowed
 User-agent: GPTBot
 Allow: /
@@ -31,3 +30,5 @@ User-agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: https://banktesthelp.github.io/sitemap.xml
+Sitemap: https://banktesthelp.github.io/matrix-of-destiny-calculator/sitemap.xml
+Sitemap: https://banktesthelp.github.io/toolnest/sitemap.xml

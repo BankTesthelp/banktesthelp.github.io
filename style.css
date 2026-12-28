@@ -371,9 +371,9 @@ li { margin-bottom: 0.35em; }
 }
 .flow-btn {
   text-align: left;
-  padding: 15px 16px;
+  padding: 16px;
   border: 2px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--radius-sm);
   background: var(--card-2);
   color: var(--ink);
   font-size: 1rem;
@@ -430,22 +430,20 @@ li { margin-bottom: 0.35em; }
 .x-stat span { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
 
 /* ---------- Sections ---------- */
-.section { padding: 54px 0; }
+.section { padding: 56px 0; }
 .section-alt { background: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .section-lead { color: var(--muted); margin-bottom: 1.5em; max-width: 720px; font-size: 1.02rem; }
 
 /* ---------- Mock-test showcase card ---------- */
 .x-showcase {
-  background:
-    linear-gradient(120deg, rgba(15, 118, 110, 0.08), transparent 55%),
-    var(--card);
+  background: var(--card);
   border: 1px solid var(--border-strong);
   border-radius: 20px;
   padding: 30px;
   box-shadow: var(--shadow-lift);
   display: grid;
   grid-template-columns: 1fr;
-  gap: 22px;
+  gap: 24px;
 }
 .x-showcase h2 { margin: 8px 0 8px; }
 .x-showcase p { color: var(--muted); }
@@ -876,7 +874,7 @@ li { margin-bottom: 0.35em; }
 }
 .x-pattern-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--gold-dark), #FB923C);
+  background: #F97316;
   border-radius: 999px;
 }
 
@@ -1088,7 +1086,7 @@ li { margin-bottom: 0.35em; }
   border: 1px solid var(--border);
   border-top: 4px solid var(--teal);
   border-radius: 20px;
-  padding: 30px 26px;
+  padding: 32px 24px;
   box-shadow: var(--shadow-lift);
   text-align: center;
 }
@@ -1175,7 +1173,7 @@ li { margin-bottom: 0.35em; }
 .x-palette {
   display: flex;
   flex-wrap: wrap;
-  gap: 7px;
+  gap: 8px;
   margin-bottom: 16px;
 }
 .x-pal-dot {
@@ -1185,7 +1183,7 @@ li { margin-bottom: 0.35em; }
   border: 1px solid var(--border-strong);
   background: var(--card);
   color: var(--ink);
-  border-radius: 9px;
+  border-radius: 8px;
   font-size: 0.85rem;
   font-weight: 700;
   font-family: var(--font);
@@ -1234,15 +1232,15 @@ button.x-pal-dot { cursor: pointer; }
 .x-qcard .q-counter { margin-bottom: 10px; }
 .q-counter { font-size: 0.9rem; color: var(--muted); margin-bottom: 14px; font-weight: 600; }
 .q-text { font-size: 1.35rem; font-weight: 700; font-family: var(--font-display); margin-bottom: 20px; color: var(--cream); }
-.options { display: grid; gap: 11px; margin-bottom: 20px; }
+.options { display: grid; gap: 12px; margin-bottom: 20px; }
 .option-btn {
   display: flex;
   align-items: flex-start;
   gap: 12px;
   text-align: left;
-  padding: 15px 16px;
+  padding: 16px;
   border: 2px solid var(--border);
-  border-radius: 14px;
+  border-radius: var(--radius-sm);
   background: #FFFFFF;
   color: var(--ink);
   font-size: 1.02rem;
@@ -1275,7 +1273,7 @@ button.x-pal-dot { cursor: pointer; }
 .explanation {
   background: var(--teal-tint);
   border-left: 4px solid var(--teal);
-  padding: 13px 16px;
+  padding: 12px 16px;
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   margin-bottom: 18px;
   font-size: 0.95rem;
@@ -1290,7 +1288,7 @@ button.x-pal-dot { cursor: pointer; }
   border: 1px solid var(--border);
   border-top: 4px solid var(--teal);
   border-radius: 20px;
-  padding: 30px 26px;
+  padding: 32px 24px;
   box-shadow: var(--shadow-lift);
   text-align: center;
   margin-bottom: 22px;
@@ -1474,7 +1472,7 @@ button.x-pal-dot { cursor: pointer; }
 }
 .x-break-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--gold-dark), #FB923C);
+  background: #F97316;
   border-radius: 999px;
 }
 
@@ -1566,7 +1564,7 @@ button.x-pal-dot { cursor: pointer; }
 }
 
 /* ---------- Specificity fixes: new x- components win over legacy classes ---------- */
-.quiz-start.x-start { padding: 30px 26px; }
+.quiz-start.x-start { padding: 32px 24px; }
 .timer.x-timer {
   background: var(--gold);
   color: #FFFFFF;
@@ -1840,7 +1838,7 @@ button.x-pal-dot { cursor: pointer; }
 .edu-topic-row, .edu-guide-row { display: grid; grid-template-columns: 56px 1fr auto; gap: 16px; align-items: center; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 20px; padding: 18px 20px; }
 .edu-topic-row h3, .edu-guide-row h3 { font-size: 1.1rem; margin-bottom: 4px; }
 .edu-topic-row p, .edu-guide-row p { color: #5B6472; font-size: 0.95rem; }
-.edu-num { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: #E6F4F1; color: #0B5E57; font-weight: 800; font-size: 1.05rem; }
+.edu-num { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: var(--radius-sm); background: #E6F4F1; color: #0B5E57; font-weight: 800; font-size: 1.05rem; }
 .edu-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .edu-step { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 20px; padding: 24px; }
 .edu-step-num { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #C2410C; color: #FFFFFF; font-weight: 800; font-size: 1.2rem; margin-bottom: 14px; }
@@ -1868,3 +1866,72 @@ button.x-pal-dot { cursor: pointer; }
 .cookie-accept { background: #C2410C; color: #FFFFFF; }
 .cookie-decline { background: transparent; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.6); }
 @media (max-width: 560px) { .cookie-banner { padding: 12px 14px; } }
+
+/* ============================================================
+   Design rules pass (2026-12-28) — 10 rules, CSS level
+   1 alignment · 4 spacing scale · 5 fewer containers ·
+   8 image consistency · 9 keyboard awareness · 10 feedback
+   ============================================================ */
+:root {
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px;
+}
+/* 1 — one consistent reading edge: body left, center only where set */
+body { text-align: left; }
+.card p, .x-rail-card p, .edu-feature-card p, .edu-flow-card p { text-align: left; }
+/* 5 — fewer containers: picker was a card inside the start card;
+   flatten it to a divided section, hierarchy from space */
+.picker-grid {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  box-shadow: none;
+  padding: var(--space-5) 0 0;
+  margin-bottom: var(--space-4);
+}
+/* 8 — image consistency: same radius family, fixed cover heights */
+.edu-bank-card img { border-radius: var(--radius) var(--radius) 0 0; }
+.edu-page-photo img { border-radius: var(--radius-sm); aspect-ratio: 16 / 9; object-fit: cover; }
+.edu-stat-card img { border-radius: var(--radius) var(--radius) 0 0; }
+/* 9 — keyboard/mobile: quiz Next bar sticks to bottom, anchors
+   clear the sticky header, inputs never trigger iOS zoom */
+[id] { scroll-margin-top: 88px; }
+input, select, textarea { font-size: 16px; }
+@media (max-width: 720px) {
+  .quiz-nav {
+    position: sticky;
+    bottom: 0;
+    z-index: 40;
+    background: #FFFFFF;
+    border-top: 1px solid var(--border);
+    padding: var(--space-3) 0 calc(var(--space-3) + env(safe-area-inset-bottom));
+    margin-top: var(--space-4);
+  }
+  .quiz-nav .btn { flex: 1; }
+}
+/* 10 — interaction feedback: press states, disabled, loading */
+.btn:active, .cookie-btn:active, .nav-toggle:active { transform: translateY(0) scale(0.98); }
+.btn:disabled, .btn[disabled] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn.is-loading { pointer-events: none; opacity: 0.75; }
+.btn.is-loading::after {
+  content: ""; display: inline-block; width: 14px; height: 14px;
+  margin-left: 8px; vertical-align: -2px; border-radius: 50%;
+  border: 2px solid currentColor; border-top-color: transparent;
+  animation: btn-spin 0.7s linear infinite;
+}
+@keyframes btn-spin { to { transform: rotate(360deg); } }
+.option-btn:active:not(:disabled) { transform: scale(0.99); }
+.x-quiz-chips a, .x-mark-btn, .x-pal-dot { transition: background 0.15s ease, color 0.15s ease, transform 0.1s ease; }
+.x-quiz-chips a:active, .x-mark-btn:active { transform: scale(0.97); }
+.card, .edu-bank-card, .edu-feature-card, .x-bank-tile, .x-guide-row {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+@media (hover: hover) {
+  .edu-bank-card:hover, .x-bank-tile:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn.is-loading::after { animation: none; }
+  .card, .edu-bank-card, .edu-feature-card, .x-bank-tile, .x-guide-row,
+  .x-quiz-chips a, .x-mark-btn, .x-pal-dot { transition: none; }
+}

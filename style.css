@@ -1994,7 +1994,9 @@ h1,h2,h3{letter-spacing:-.025em}
 .nav-dot{border-radius:10px}
 .nav-dot.current{background:var(--teal);color:#fff}
 .nav-dot.answered{background:#ccfbf1;color:#115e59}
-.flow-btn,.bank-pick-btn{border:1.5px solid var(--border);border-radius:16px;background:#fff;transition:border-color .2s,background .2s,transform .15s}
+.flow-btn,.bank-pick-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1.5px solid var(--border);border-radius:16px;background:#fff;color:var(--ink);box-shadow:none;transition:border-color .2s,background .2s,transform .15s}
+.bank-pick-btn .bank-pick-pattern{color:#475569;opacity:1}
+.flow-btn:hover,.bank-pick-btn:hover{color:#115e59}
 .flow-btn:hover,.bank-pick-btn:hover{border-color:#99f6e4;background:#f0fdfa}
 .flow-btn.selected{border-color:var(--teal);background:#f0fdfa}
 .x-tab{border-radius:12px}

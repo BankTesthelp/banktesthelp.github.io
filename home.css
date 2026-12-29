@@ -109,7 +109,7 @@ select:focus{border-color:var(--teal)}
 .quiz-band::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.1);filter:blur(50px);right:-90px;top:-140px}
 .quiz-band h3{font-size:clamp(24px,3.5vw,32px);color:#fff;margin-bottom:8px}
 .quiz-band p{color:#ccfbf1;max-width:520px}
-.quiz-band .eyebrow{color:#99f6e4}.quiz-band .eyebrow::before{background:#99f6e4}
+.quiz-band .eyebrow{color:#ffffff}.quiz-band .eyebrow::before{background:#ffffff}
 .btn-white{background:#fff;color:var(--teal-dark);font-size:17px;padding:17px 32px;position:relative;z-index:1;box-shadow:0 12px 28px rgba(0,0,0,.18)}
 .btn-white:hover{transform:translateY(-2px)}
 .bank-rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}

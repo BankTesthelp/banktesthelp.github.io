@@ -1936,12 +1936,89 @@ input, select, textarea { font-size: 16px; }
   .x-quiz-chips a, .x-mark-btn, .x-pal-dot { transition: none; }
 }
 
-/* Dead-click fix (2026-12-29, re-prepared on current live style.css):
-   whole bank card / topic row / guide row clickable, not only the small
-   "Open/Start/Read" text link. Each container has exactly one .card-link
-   (verified in index.html: 33 containers). Clarity Dec 20-26: dead clicks
-   28.4% of sessions, rage clicks 1.78% (+346% week over week). */
-.edu-bank-card, .edu-topic-row, .edu-guide-row { position: relative; }
-.edu-bank-card .card-link::after,
-.edu-topic-row .card-link::after,
-.edu-guide-row .card-link::after { content: ""; position: absolute; inset: 0; }
+/* ============================================================
+   Design 3 Plus override (2026-12-29) — white + teal clean
+   fintech, approved preview design3-plus.html. Restyles the
+   shared components only; content and quiz JS untouched.
+   ============================================================ */
+:root{
+  --ink:#0f172a; --cream:#0f172a; --muted:#64748b;
+  --border:#e2e8f0; --border-strong:#cbd5e1;
+  --coral:#0f766e; --coral-dark:#115e59; --coral-tint:#f0fdfa;
+  --gold:#0f766e; --gold-dark:#115e59; --gold-light:#115e59; --gold-tint:#f0fdfa;
+  --teal-tint:#f0fdfa; --teal-pale:#f8fafc; --bg-soft:#f8fafc; --card-2:#f8fafc;
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 4px 16px rgba(15,23,42,.05);
+  --shadow-lift:0 2px 4px rgba(15,23,42,.06),0 16px 40px rgba(15,118,110,.14);
+}
+body{background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.025em}
+.container{max-width:1120px;padding:0 24px}
+.site-header{background:rgba(255,255,255,.88);backdrop-filter:blur(12px);box-shadow:none;border-bottom:1px solid var(--border)}
+.brand{font-weight:900;letter-spacing:-.03em}
+.site-nav a{font-weight:600;color:#475569}
+.site-nav a:hover{color:var(--teal);text-decoration:none}
+.btn{border-radius:14px;font-weight:800;transition:transform .15s,box-shadow .2s,background .2s,border-color .2s}
+.btn:active{transform:scale(.97)}
+.btn-primary,.btn-green,.btn-orange{background:linear-gradient(180deg,#12897f,#0f766e);color:#fff;box-shadow:0 10px 24px rgba(15,118,110,.32)}
+.btn-primary:hover,.btn-green:hover,.btn-orange:hover{background:linear-gradient(180deg,#12897f,#0f766e);box-shadow:0 14px 32px rgba(15,118,110,.4);transform:translateY(-1px)}
+.btn-secondary,.btn-outline{background:#fff;color:var(--ink);border:1.5px solid #cbd5e1}
+.btn-secondary:hover,.btn-outline:hover{border-color:var(--teal);color:#115e59;background:#fff}
+.page-hero{background:linear-gradient(180deg,#ecfdf9 0%,#f0fdfa 55%,#fff 100%);border-bottom:1px solid var(--border);padding:56px 0 40px;margin-bottom:32px}
+.page-hero h1{font-weight:900;letter-spacing:-.03em}
+.breadcrumbs{font-weight:600}
+.edu-hero{background:linear-gradient(180deg,#ecfdf9 0%,#f0fdfa 55%,#fff 100%)}
+.edu-kicker{color:var(--teal)}
+.edu-doodle-orange{color:var(--teal)}
+.card,.edu-bank-card,.edu-feature-card,.edu-stat-card,.edu-flow-card,.edu-testimonial,.post-item,.x-topic-panel,.quiz-wrap,.mock-side,.book-banner{
+  border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover,.edu-bank-card:hover,.edu-feature-card:hover,.post-item:hover{
+  transform:translateY(-4px);border-color:#99f6e4;box-shadow:var(--shadow-lift)}
+.edu-tile.orange,.edu-avatar.orange{background:#f0fdfa;color:#115e59}
+.badge{background:#f0fdfa;color:#115e59;border:1px solid #99f6e4;border-radius:999px;font-weight:700}
+.pattern-table{border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.pattern-table th{background:#f0fdfa;color:#115e59}
+.pattern-table tr:nth-child(even) td{background:#f8fafc}
+.faq-item{background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden}
+.faq-item.open{border-color:#99f6e4}
+.faq-q{font-weight:800}
+.faq-q::after{color:var(--teal)}
+.option-btn{border:1.5px solid var(--border);border-radius:14px;background:#fff;transition:border-color .2s,background .2s,transform .15s}
+.option-btn:hover:not(:disabled){border-color:#99f6e4;background:#f0fdfa}
+.option-btn:active:not(:disabled){transform:scale(.99)}
+.option-btn.correct{border-color:#10b981;background:#ecfdf5}
+.option-btn.wrong{border-color:#fca5a5;background:#fef2f2}
+.progress-bar{background:#e2e8f0;border-radius:999px;overflow:hidden}
+.progress-fill{background:linear-gradient(90deg,#0f766e,#14b8a6)}
+.quiz-topbar{border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow)}
+.nav-dot{border-radius:10px}
+.nav-dot.current{background:var(--teal);color:#fff}
+.nav-dot.answered{background:#ccfbf1;color:#115e59}
+.flow-btn,.bank-pick-btn{border:1.5px solid var(--border);border-radius:16px;background:#fff;transition:border-color .2s,background .2s,transform .15s}
+.flow-btn:hover,.bank-pick-btn:hover{border-color:#99f6e4;background:#f0fdfa}
+.flow-btn.selected{border-color:var(--teal);background:#f0fdfa}
+.x-tab{border-radius:12px}
+.x-tab.active{background:var(--teal);color:#fff}
+.note-box,.notice-box{border-radius:16px;border:1px solid #99f6e4;background:#f0fdfa}
+.form-group input,.form-group textarea,.contact-form input,.contact-form textarea{
+  border:1.5px solid #cbd5e1;border-radius:12px}
+.form-group input:focus,.form-group textarea:focus{border-color:var(--teal);outline:3px solid rgba(15,118,110,.18)}
+.cookie-banner{border-radius:16px;box-shadow:var(--shadow-lift)}
+.site-footer{background:#f8fafc;color:#475569;border-top:1px solid var(--border)}
+.site-footer .brand{color:var(--ink)}
+.site-footer .brand span{color:var(--teal)}
+.footer-col h3{color:var(--ink)}
+.footer-col a{color:#475569;font-weight:600}
+.footer-col a:hover{color:var(--teal)}
+.footer-bottom{border-top:1px solid var(--border)}
+.footer-note{color:#64748b}
+.footer-owner,.owner-line{color:var(--ink);font-weight:800}
+@media(max-width:760px){.container{padding:0 18px}.page-hero{padding:40px 0 28px}}
+.x-sec-head h2::after,.x-page-hero h1::after{background:linear-gradient(90deg,#0f766e,#14b8a6)}
+.x-pattern-fill,.x-break-fill{background:linear-gradient(90deg,#0f766e,#14b8a6)}
+.cookie-banner{background:#0f172a}
+.cookie-banner a{color:#5eead4}
+.cookie-accept{background:#0f766e}
+.cookie-btn{border-radius:11px}
+.edu-cta .btn-orange,.edu-cta .btn-primary{background:#fff;color:#115e59}
+.edu-cta .btn-orange:hover,.edu-cta .btn-primary:hover{background:#f0fdfa}

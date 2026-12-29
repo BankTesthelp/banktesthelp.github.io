@@ -1935,3 +1935,13 @@ input, select, textarea { font-size: 16px; }
   .card, .edu-bank-card, .edu-feature-card, .x-bank-tile, .x-guide-row,
   .x-quiz-chips a, .x-mark-btn, .x-pal-dot { transition: none; }
 }
+
+/* Dead-click fix (2026-12-29, re-prepared on current live style.css):
+   whole bank card / topic row / guide row clickable, not only the small
+   "Open/Start/Read" text link. Each container has exactly one .card-link
+   (verified in index.html: 33 containers). Clarity Dec 20-26: dead clicks
+   28.4% of sessions, rage clicks 1.78% (+346% week over week). */
+.edu-bank-card, .edu-topic-row, .edu-guide-row { position: relative; }
+.edu-bank-card .card-link::after,
+.edu-topic-row .card-link::after,
+.edu-guide-row .card-link::after { content: ""; position: absolute; inset: 0; }
